@@ -1,0 +1,752 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+/* Default icon color */
+i {
+    color: white;
+}
+
+/* Main background */
+.main {
+    background-image: url("netflixbackground3.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 85vh;
+    position: relative;
+}
+
+/* Black transparent overlay */
+.overlay {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/* Navbar */
+nav {
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 63px;
+    position: relative;
+    z-index: 2;
+}
+
+nav img {
+    width: 114px;
+}
+
+/* Hero text */
+.hero {
+    height: calc(85vh - 63px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    z-index: 2;
+    padding: 0 30px;
+    text-align: center;
+}
+
+.hero> :first-child,
+.hero> :nth-child(2) {
+    font-weight: bolder;
+    font-size: 45px;
+    line-height: 1.2;
+}
+
+.hero> :nth-child(3),
+.hero> :nth-child(4) {
+    font-weight: 400;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.hero-buttons input {
+    padding: 12px 15px;
+    font-size: 16px;
+    width: 300px;
+    border: 0.5px solid white;
+    border-radius: 4px;
+    outline: none;
+    background-color: black;
+    color: white;
+}
+
+.hero-buttons input:hover {
+    border: 2px solid white;
+}
+
+.btn {
+    padding: 8px 18px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.red-btn {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
+
+/* Separation bar */
+.separation {
+    height: 11px;
+    background-color: rgb(45, 45, 45);
+}
+
+p {
+    color: white;
+    font-weight: 900;
+    margin-top: 30px;
+    margin-left: 50px;
+    font-size: 25px;
+}
+
+p i {
+    color: red;
+}
+
+/* Movies Section */
+.movies-section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.movie-box {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-box:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px red;
+}
+
+/* Sample movie images */
+.box1 {
+    background-image: url("moviesimg1.jpg");
+}
+
+.box2 {
+    background-image: url("moviesimg2.jpg");
+}
+
+.box3 {
+    background-image: url("moviesimg3.jpg");
+}
+
+.box4 {
+    background-image: url("moviesimg4.jpg");
+}
+
+.box5 {
+    background-image: url("moviesimg5.jpg");
+}
+
+.box6 {
+    background-image: url("moviesimg6.jpg");
+}
+
+.box7 {
+    background-image: url("moviesimg7.jpg");
+}
+
+.box8 {
+    background-image: url("moviesimg8.jpg");
+}
+
+.box9 {
+    background-image: url("moviesimg9.jpg");
+}
+
+.box10 {
+    background-image: url("moviesimg10.jpg");
+}
+
+.box11 {
+    background-image: url("moviesimg11.jpg");
+}
+
+.box12 {
+    background-image: url("moviesimg12.jpg");
+}
+
+.box13 {
+    background-image: url("moviesimg13.jpg");
+}
+
+.box14 {
+    background-image: url("moviesimg14.jpg");
+}
+
+.box15 {
+    background-image: url("moviesimg15.jpg");
+}
+
+.box16 {
+    background-image: url("moviesimg16.jpg");
+}
+
+.box17 {
+    background-image: url("moviesimg17.jpg");
+}
+
+.box18 {
+    background-image: url("moviesimg18.jpg");
+}
+
+.box19 {
+    background-image: url("moviesimg19.jpg");
+}
+
+.box20 {
+    background-image: url("moviesimg20.jpg");
+}
+
+.box21 {
+    background-image: url("moviesimg21.jpg");
+}
+
+.box22 {
+    background-image: url("moviesimg22.jpg");
+}
+
+.box23 {
+    background-image: url("moviesimg23.jpg");
+}
+
+.box24 {
+    background-image: url("moviesimg24.jpg");
+}
+
+.box25 {
+    background-image: url("moviesimg25.jpg");
+}
+
+.box26 {
+    background-image: url("moviesimg26.jpg");
+}
+
+.box27 {
+    background-image: url("moviesimg27.jpg");
+}
+
+.box28 {
+    background-image: url("moviesimg28.jpg");
+}
+
+.box29 {
+    background-image: url("moviesimg29.jpg");
+}
+
+.box30 {
+    background-image: url("moviesimg30.jpg");
+}
+
+.box31 {
+    background-image: url("moviesimg31.jpg");
+}
+
+.box32 {
+    background-image: url("moviesimg32.jpg");
+}
+
+.box33 {
+    background-image: url("moviesimg33.jpg");
+}
+
+.box34 {
+    background-image: url("moviesimg34.jpg");
+}
+
+.box35 {
+    background-image: url("moviesimg35.jpg");
+}
+
+.box36 {
+    background-image: url("moviesimg36.jpg");
+}
+
+
+
+/* All show */
+.all-show:hover {
+    box-shadow: 0 8px 20px yellow;
+}
+
+.show {
+    height: 90px;
+    width: 100%;
+    text-align: center;
+}
+
+.show1 {
+    color: white;
+}
+
+.show2 {
+    color: rgb(93, 9, 239);
+    margin-top: 0;
+}
+
+.show1 i {
+    color: rgb(243, 9, 204);
+}
+
+.show2 i {
+    color: rgb(227, 14, 14);
+    margin-left: 10px;
+}
+
+/* Biggest shows */
+.biggestshow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.show-section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.show-image {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 50px;
+}
+
+.show-image:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px blue;
+}
+
+.show10 {
+    background-image: url("squidgame2.jpg");
+}
+
+.show20 {
+    background-image: url("from1.jpg");
+}
+
+.show30 {
+    background-image: url("dark1.jpg");
+}
+
+.p4 {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.net-logo {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0;
+}
+
+.logo2 img {
+    height: 50px;
+    width: 150px;
+    object-fit: contain;
+}
+
+/* Join Section */
+.join {
+    display: flex;
+    align-items: center;
+}
+
+.join p {
+    font-weight: 900;
+    color: white;
+}
+
+.join-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.join-box {
+    background-color: #141414;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.join-box:hover {
+    transform: scale(1.10);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 1);
+}
+
+.join-box a {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.join-box p {
+    font-size: 18px;
+    color: rgb(160, 160, 160);
+    line-height: 1.5;
+}
+
+/* Logo row */
+.logo-logo3 {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.tv-logo i,
+.download-logo i,
+.profile-logo i {
+    color: blue;
+    margin-left: 30px;
+}
+
+/* Membership */
+.membership {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.membership p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.membership i {
+    margin-right: 10px;
+}
+
+/* Hero Buttons 2 */
+.hero-buttons2 {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.hero-buttons2 input {
+    padding: 12px 50px;
+    font-size: 16px;
+    width: 300px;
+    border: 0.5px solid white;
+    border-radius: 4px;
+    outline: none;
+    background-color: rgb(17, 16, 16);
+    color: white;
+}
+
+.hero-buttons2 input:hover {
+    border: 2px solid white;
+}
+
+.hero-buttons2 ::placeholder {
+    color: white;
+}
+
+.red-btn2 {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
+
+/* Question */
+.question {
+    height: 100px;
+
+   
+}
+
+
+.question p {
+    color: rgb(199, 193, 193);
+    font-size: 20px;
+    
+}
+.question i{
+    color: rgb(242, 134, 10);
+}
+
+.help {
+    display: flex;
+    justify-content: space-between;
+    max-width: 800px;
+    margin: auto;
+    padding: 40px 0;
+    color: #757575;
+    font-size: 20px;
+}
+
+.help ul {
+    list-style: none;
+    padding: 0;
+}
+
+.help ul li {
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.help ul li:hover {
+    text-decoration: underline;
+}
+
+.language-select {
+      position: relative;
+      display: inline-block;
+      font-family: Arial, sans-serif;
+      margin-left: 100px;
+      margin-bottom: 20px;
+    }
+
+    .language-select select {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      background-color: transparent;
+      border: 1px solid #888;
+      border-radius: 6px;
+      padding: 10px 35px 10px 40px;
+      font-size: 14px;
+      color: #fff;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .language-select::before {
+      content: "🌐"; /* Language icon */
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 18px;
+      color: #fff;
+    }
+
+    .language-select::after {
+      content: "▼"; /* Dropdown arrow */
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 14px;
+      color: #fff;
+      pointer-events: none;
+    }
+
+    select option {
+      background: #222;
+      color: #fff;
+    }
+
+    .netflixindia p{
+        font-size: 20px;
+        color:rgb(165, 159, 159);
+        margin-left: 100px;
+    }
+    .learn-more p{
+        font-size: 20px;
+        color: rgb(164, 158, 158);
+        margin-left: 100px;
+    }
+    .learn-more a{
+        color: #007185;
+    }
+    .jil{
+        height: 100px;
+    }
+    .jil2{
+        height: 100px;
+        text-align: center;
+        margin-top: 100px;
+    }
+    .jil2 h2{
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgb(235, 232, 240);
+    }
+    .jil2 i{
+        color: rgb(251, 156, 156);
+    }
+
+    /* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablet Screens */
+@media (max-width: 992px) {
+  /* Hero Text */
+  .hero > :first-child,
+  .hero > :nth-child(2) {
+    font-size: 32px;
+  }
+
+  .hero > :nth-child(3),
+  .hero > :nth-child(4) {
+    font-size: 16px;
+  }
+
+  /* Movies Grid: 3 columns */
+  .movies-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Biggest Shows: 2 columns */
+  .biggestshow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Join section: 2 boxes in a row */
+  .join-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Screens */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  nav img {
+    width: 90px;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 0 10px;
+  }
+
+  .hero > :first-child,
+  .hero > :nth-child(2) {
+    font-size: 26px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons input {
+    width: 100%;
+  }
+
+  /* Movies Grid: 2 columns */
+  .movies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Shows grid */
+  .biggestshow {
+    grid-template-columns: 1fr;
+  }
+
+  /* Join section */
+  .join-section {
+    grid-template-columns: 1fr;
+  }
+
+  /* Footer help links */
+  .help {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .language-select {
+    margin-left: 0;
+    display: block;
+    text-align: center;
+  }
+
+  .netflixindia p,
+  .learn-more p {
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
+/* Small Mobiles */
+@media (max-width: 480px) {
+  .hero > :first-child,
+  .hero > :nth-child(2) {
+    font-size: 20px;
+  }
+
+  .hero > :nth-child(3),
+  .hero > :nth-child(4) {
+    font-size: 14px;
+  }
+
+  .hero-buttons input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .btn,
+  .red-btn,
+  .red-btn2 {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  /* Movies Grid: 1 column */
+  .movies-grid {
+    grid-template-columns: 1fr;
+  }
+}
